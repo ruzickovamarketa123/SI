@@ -12,12 +12,12 @@ Sdílený repozitář týmu pro zdrojové soubory diagramů, text dokumentu a pr
 
 ```
 diagramy/
-  uc/          UC diagramy (zdrojové soubory .drawio / .puml)
+  uc/          UC diagramy 
   stavove/     stavové diagramy
   komponenty/  component diagram
   db/          ER diagram
   gui/         mockupy
-dokument/      kapitoly dokumentu v Markdownu (podklady pro sdílený dokument)
+dokument/      momentalne odkaz na upravu dokumentu, TODO dokument v pdf
 podklady/      rešerše, FHIR/LOINC tabulky, poznámky
 prezentace/    zdroje prezentace
 ```
